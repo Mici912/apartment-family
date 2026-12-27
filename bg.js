@@ -2425,6 +2425,18 @@ Save as a file||Запази като файл
 Saved in your downloads.||Запазено е в изтеглените файлове.
 With the file or the code from Claude||С файла или кода от Claude
 As a file or a code, good as a backup||Като файл или код, става и за резервно копие
+Seoul, South Korea||Сеул, Южна Корея
+Tokyo, Japan||Токио, Япония
+Beijing, China||Пекин, Китай
+Rome, Italy||Рим, Италия
+Sofia, Bulgaria||София, България
+Moscow, Russia||Москва, Русия
+Washington, United States||Вашингтон, САЩ
+Madrid, Spain||Мадрид, Испания
+Cairo, Egypt||Кайро, Египет
+Cape Town, South Africa||Кейптаун, Южна Африка
+Algiers, Algeria||Алжир, Алжир
+Rabat, Morocco||Рабат, Мароко
 Evening together||Вечер заедно
 {a} and {b} from the {x} are going out.||{a} и {b} от {x!} ходят заедно.
 {a} and {b} are going out.||{a} и {b} ходят заедно.

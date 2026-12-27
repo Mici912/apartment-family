@@ -1,5 +1,5 @@
 /* the newest version when there is internet, the saved one when there is not */
-const V='apartment-ae222dcc63',FILES=['./','bg.js','manifest.webmanifest','icon-192.png','icon-512.png'];
+const V='apartment-72faf0dfc1',FILES=['./','bg.js','manifest.webmanifest','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(V).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('apartment-')&&n!==V&&n!=='apartment-fonts').map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const q=e.request,u=new URL(q.url);if(q.method!=='GET')return;
