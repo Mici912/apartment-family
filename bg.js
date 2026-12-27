@@ -2416,6 +2416,15 @@ This code is not complete. Please copy it again.||Кодът не е пълен.
 Hold your finger in the box and choose Paste.||Задръж пръст в полето и избери „Поставяне“.
 Copy the code in Claude first: Story, Settings, “Take my families to the app”. Families already here stay, unless the code has a newer version.||Първо копирай кода в Claude: История, Настройки, „Пренеси семействата ми в приложението“. Семействата, които вече са тук, остават, освен ако в кода има по-нова версия.
 Bring them||Доведи ги
+Only a part of the code arrived. Phones sometimes cut long texts. Please use the file.||Пристигна само част от кода. Телефоните понякога режат дълги текстове. Моля, използвай файла.
+This is not the code of your families.||Това не е кодът на семействата ти.
+Choose the file with your families, or paste the code. Families already here stay, unless the new ones are more recent.||Избери файла със семействата си или постави кода. Семействата, които вече са тук, остават, освен ако новите са по-скорошни.
+Choose the file||Избери файла
+Paste the code||Постави кода
+Save as a file||Запази като файл
+Saved in your downloads.||Запазено е в изтеглените файлове.
+With the file or the code from Claude||С файла или кода от Claude
+As a file or a code, good as a backup||Като файл или код, става и за резервно копие
 Evening together||Вечер заедно
 {a} and {b} from the {x} are going out.||{a} и {b} от {x!} ходят заедно.
 {a} and {b} are going out.||{a} и {b} ходят заедно.
